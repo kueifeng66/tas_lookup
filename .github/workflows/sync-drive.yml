@@ -10,7 +10,7 @@ on:
         default: false
   schedule:
     # Weekly automatic check (Sundays 02:00 UTC / 10:00 Taipei)
-    - cron: '0 2 * * 0'
+    - cron: '0 1 * * *'
 
 permissions:
   contents: write
