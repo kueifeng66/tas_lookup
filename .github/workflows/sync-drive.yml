@@ -10,7 +10,7 @@ on:
         default: false
   schedule:
     # every day at 9:00 in the morning
-    - cron: '0 1 * * *'
+    - cron: '0 * * * *'
 
 permissions:
   contents: write
