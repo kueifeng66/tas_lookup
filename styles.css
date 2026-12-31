@@ -916,6 +916,7 @@ dialog.modal::backdrop {
   padding: 1rem 1.25rem;
   border-bottom: 1px solid var(--border);
   background: var(--surface-alt);
+  flex-shrink: 0;
 }
 
 .modal-header h2 {
@@ -948,6 +949,7 @@ dialog.modal::backdrop {
   padding: 0.65rem 1.25rem;
   border-bottom: 1px solid var(--border);
   background: var(--surface);
+  flex-shrink: 0;
 }
 
 .reader-search-box,
@@ -969,6 +971,8 @@ dialog.modal::backdrop {
 }
 
 .reader-body {
+  flex: 1 1 auto;
+  min-height: 0;
   overflow-y: auto;
   padding: 1rem 1.25rem 1.5rem;
   display: flex;
@@ -978,10 +982,10 @@ dialog.modal::backdrop {
 }
 
 .page-block {
+  flex: 0 0 auto;
   background: var(--surface);
   border: 1px solid var(--border);
   border-radius: var(--radius-md);
-  overflow: hidden;
 }
 .page-block.is-target {
   border-color: var(--accent);
@@ -994,6 +998,7 @@ dialog.modal::backdrop {
   padding: 0.45rem 0.8rem;
   background: var(--surface-alt);
   border-bottom: 1px solid var(--border);
+  border-radius: var(--radius-md) var(--radius-md) 0 0;
   font-size: 0.8rem;
   font-weight: 700;
 }
@@ -1009,6 +1014,8 @@ dialog.modal::backdrop {
 
 /* Settings Modal */
 .settings-body {
+  flex: 1 1 auto;
+  min-height: 0;
   overflow-y: auto;
   padding: 1rem 1.25rem 1.5rem;
   display: flex;
@@ -1017,6 +1024,7 @@ dialog.modal::backdrop {
 }
 
 .settings-section {
+  flex: 0 0 auto;
   border-bottom: 1px solid var(--border);
   padding-bottom: 1.1rem;
 }
