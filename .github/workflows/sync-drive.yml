@@ -9,7 +9,7 @@ on:
         required: false
         default: false
   schedule:
-    # Weekly automatic check (Sundays 02:00 UTC / 10:00 Taipei)
+    # every day at 9:00 in the morning
     - cron: '0 1 * * *'
 
 permissions:
